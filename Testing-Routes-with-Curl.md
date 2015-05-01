@@ -17,7 +17,8 @@ Connection: keep-alive
 
 ## Get Token
 `curl -i -X POST -H "Content-Type: application/json" -d '{"email":"foo", "password": "bar"}' http://localhost:7667/api/v1/users/5543410f7dc0ad507f6574cf/authenticate` results in: 
-```HTTP/1.1 200 OK
+```
+HTTP/1.1 200 OK
 X-Powered-By: Express
 Access-Control-Allow-Origin: *
 Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept
