@@ -37,3 +37,23 @@ results in:
 ```
 {"_id":"5543a674b33192e209039e5b","url":"BASE_URL/4k4BqScnf"}~ 
 ```
+
+### Upload file to Drop
+```
+curl -i -X POST -H "Authorization: eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJlbWFpbCI6ImZvbzEifQ.ieioiEa_x97Ecx_DtObiYP1NONP70BMnVinuC-36IGU" -H "Content-Type: multipart/form-data" -F "data=@index.js" http://localhost:7667/api/v1/users/554349c929acc49c0014f790/drops/5543d399f159dc4c3afe96d7
+```
+
+results in:
+```
+TODO
+```
+
+### Delete Drop
+```
+curl -i -X DELETE -H "Authorization: eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJlbWFpbCI6ImZvbzEifQ.ieioiEa_x97Ecx_DtObiYP1NONP70BMnVinuC-36IGU" -H "Content-Type: multipart/form-data" http://localhost:7667/api/v1/users/554349c929acc49c0014f790/drops/5543d399f159dc4c3afe96d7
+```
+
+results in:
+```
+TODO
+```
