@@ -8,6 +8,9 @@ If you'd open the app right now, you'd get an **Application Error**. We need to 
 ## Starting the app
 Run `heroku ps:scale web=1` to create a dyno and let the app run.
 
+## Considerations
+Note that the `port` variable in the configuration file is omitted if deployed to heroku. Heroku itself sets an environment variable that replaces the configuration file port variable.
+
 ## Common Problems
 To debug the problems you might experience, type `heroku logs --tail` and go through the listed problems below. Please note: Github Issues are not meant to help you with your problems.
 
